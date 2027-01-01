@@ -1,7 +1,7 @@
 Tự học Khoa học Máy Tính
 ===============================
 
-Lưu ý: trang hướng dẫn này đã có những thay đổi lớn vào tháng 5/2020. Để xem phiên bản trước, [click vào đây](https://teachyourselfcs.com/2016/).
+Lưu ý: trang hướng dẫn này đã có những thay đổi lớn vào tháng 5/2020. Để xem phiên bản trước, [bấm vào đây](https://teachyourselfcs.com/2016/).
 
 Nếu bạn là một kỹ sư tự học hoặc tốt nghiệp từ bootcamp, bạn nợ chính bản thân mình việc học khoa học máy tính (KHMT). Rất may, bạn có thể tham gia một chương trình giáo dục KHMT đẳng cấp thế giới mà không cần đầu tư nhiều năm hay bỏ một lượng tiền tương đối để có một tấm bằng 💸.
 
@@ -19,20 +19,20 @@ Học tất cả chín chủ đề dưới đây, tốt nhất là theo thứ t�
 
 |Chủ đề|Tại sao học?|Sách|Video|
 |:------|:---------|:---|:-----|
-| **[Lập trình](#lập-trình)**| Đừng là người “chưa bao giờ hiểu rõ” về một thứ như đệ quy.|*Cấu trúc và diễn giải các chương trình máy tính*|Brian Harvey's Berkeley CS 61A|
-|**[Kiến trúc máy tính](#kiến-trúc-máy-tính)**|Nếu bạn không có nền tẳng vững chắc về cách máy tính thực sự hoạt động, tất cả các bản abstraction cao hơn của bạn sẽ trở nên không mạch lạc.|*Hệ thống máy tính: Góc nhìn của một lập trình viên*|Berkeley CS 61C|
-|**[Thuật toán và cấu trúc dữ liệu](#thuật-toán-và-cấu-trúc-dữ-liệu)**| Nếu bạn không biết cách sử dụng cấu trúc dữ liệu phổ biến như ngăn xếp, hàng đợi, cây, và đồ thị, bạn sẽ không có thể giải quyết các vấn đề khó.|*Hướng dẫn Thiết kế Thuật toán*|Bài giảng của Steven Skiena|
+| **[Lập trình](#lập-trình)**| Đừng học lập trình kiểu "cưỡi ngựa xem hoa".|*Cấu trúc và diễn giải các chương trình máy tính*|Brian Harvey's Berkeley CS 61A|
+|**[Kiến trúc máy tính](#kiến-trúc-máy-tính)**|Nếu bạn không có nền tẳng vững chắc về cách máy tính thực sự hoạt động, mọi lớp trừu tượng bậc cao của bạn sẽ trở nên không mạch lạc.|*Hệ thống máy tính: Góc nhìn của một lập trình viên*|Berkeley CS 61C|
+|**[Thuật toán và cấu trúc dữ liệu](#thuật-toán-và-cấu-trúc-dữ-liệu)**| Nếu bạn không biết cách sử dụng cấu trúc dữ liệu phổ biến như ngăn xếp, hàng đợi, cây, và đồ thị, bạn sẽ đuối sức với các bài toán khó hơn.|*Hướng dẫn Thiết kế Thuật toán*|Bài giảng của Steven Skiena|
 |**[Toán cho KHMT](#toán-học-cho-khoa-học-máy-tính)**| KHMT về cơ bản là một nhánh của toán học ứng dụng, vì vậy học toán sẽ mang lại cho bạn lợi thế cạnh tranh.|*Toán học cho Khoa học Máy tính*|MIT 6.042J của Tom Leighton|
 |**[Hệ điều hành](#hệ-điều-hành)**| Hầu hết các đoạn mã bạn viết được chạy bởi một hệ điều hành, vì vậy bạn nên biết chúng tương tác như thế nào.|*Hệ điều hành: Ba mảnh dễ dàng*|Berkeley CS 162|
-|**[Mạng máy tính](#mạng-máy-tính)**|Internet là một vấn đề lớn: bạn cần hiểu cách nó hoạt động để khai thác hết tiềm năng của nó.|*Mạng máy tính: một cách tiếp cận từ tầng trên xuống dưới*|Stanford CS 144|
-|**[Cơ sở dữ liệu](#cơ-sở-dữ-liệu)**|Dữ liệu là trọng tâm của hầu hết các chương trình quan trọng, nhưng ít người hiểu cách hệ thống cơ sở dữ liệu thực sự hoạt động.|*Đọc trong Hệ thống Cơ sở Dữ liệu*|Joe Hellerstein's Berkeley CS 186|
-|**[Ngôn ngữ và Trình biên dịch](#ngôn-ngữ-và-trình-biên-dịch)**|Nếu bạn hiểu cách ngôn ngữ và trình biên dịch thực sự hoạt động, bạn sẽ viết mã tốt hơn và học ngôn ngữ mới dễ dàng hơn.|*Tạo thông dịch viên*|Khóa học của Alex Aiken trên edX|
-|**[Hệ thống phân tán](#hệ-thống-phân-tán)**|Ngày nay, *hầu hết* hệ thống là phân tán.|*Thiết kế các ứng dụng chuyên sâu về dữ liệu* của Martin Kleppmann|MIT 6.824|
+|**[Mạng máy tính](#mạng-máy-tính)**|Internet thực sự quan trọng: biết nó vận hành ra sao thì mới khai thác nó hiệu quả.|*Mạng máy tính: một cách tiếp cận từ tầng trên xuống dưới*|Stanford CS 144|
+|**[Cơ sở dữ liệu](#cơ-sở-dữ-liệu)**|Dữ liệu là trọng tâm của hầu hết các chương trình quan trọng, nhưng ít người hiểu sâu cách hệ thống cơ sở dữ liệu thực sự vận hành.|*Đọc trong Hệ thống Cơ sở Dữ liệu*|Joe Hellerstein's Berkeley CS 186|
+|**[Ngôn ngữ và Trình biên dịch](#ngôn-ngữ-và-trình-biên-dịch)**|Nếu bạn biết những đoạn mã mình viết được tiếp nhận và xử lý ra sao, bạn sẽ học ngôn ngữ mới dễ hơn và viết mã chất lượng hơn.|*Tạo thông dịch viên*|Khóa học của Alex Aiken trên edX|
+|**[Hệ thống phân tán](#hệ-thống-phân-tán)**|Ngày nay, *hầu hết* các hệ thống là hệ thống phân tán.|*Thiết kế các ứng dụng chuyên sâu về dữ liệu* của Martin Kleppmann|MIT 6.824|
 
-Vẫn còn quá nhiều?
+Nhiều quá ư?
 ---------------
 
-Nếu ý tưởng tự học 9 chủ đề trong nhiều năm làm bạn cảm thấy quá sức, chúng tôi khuyên bạn chỉ nên tập trung vào hai cuốn sách: *Hệ thống máy tính: Quan điểm của một lập trình viên* và *Thiết kế các ứng dụng tập trung về dữ liệu*. Theo kinh nghiệm của chúng tôi, hai cuốn sách này mang lại hiệu quả cực kỳ cao trên tổng thời gian đầu tư học, đặc biệt cho các kỹ sư tự học và tốt nghiệp từ bootcamp làm việc trên các ứng dụng trực tuyến. Chúng cũng có thể được coi là chất xúc tác giúp bạn có động lực học các chủ đề còn lại.
+Nếu bạn cảm thấy mình không đủ sức để tự học 9 chủ đề này trong nhiều năm, chúng tôi khuyên bạn tập trung vào hai cuốn sách: *Hệ thống máy tính: Quan điểm của một lập trình viên* và *Thiết kế các ứng dụng tập trung về dữ liệu*. Theo kinh nghiệm của chúng tôi, hai cuốn này đem lại rất nhiều kiến thức, đặc biệt cho các kỹ sư tự học và tốt nghiệp từ bootcamp làm việc trên các ứng dụng trực tuyến. Hai cuốn này cũng có thể làm "chất xúc tác" giúp bạn có động lực học các chủ đề còn lại.
 
 Tại sao phải học khoa học máy tính?
 ---------------------------
@@ -42,15 +42,15 @@ Có 2 loại kỹ sư phần mềm:
 - những người hiểu rõ về khoa học máy tính để làm những công việc đầy thử thách và sáng tạo. 
 - những người chỉ làm việc đều đều vì họ đã quen thuộc với một số công cụ.
 
-Cả hai đều tự gọi mình là kỹ sư phần mềm và cả hai đều có xu hướng kiếm được mức lương tương tự khi mới vào nghề. Nhưng các kỹ sư loại 1 sẽ tiến tới công việc hoàn thiện hơn và được trả lương cao, xứng đáng hơn theo thời gian, cho dù đó là các dự án thương mại hay các dự án nguồn mở, người quản lý về kỹ thuật hay bản thân là cá nhân xuất sắc.
+Cả hai đều tự gọi mình là kỹ sư phần mềm và cả hai đều có xu hướng kiếm được mức lương tương tự khi mới vào nghề. Nhưng các kỹ sư loại 1 sẽ tiến tới nhận những công việc thỏa mãn hơn và được trả lương cao, xứng đáng hơn theo thời gian, cho dù đó là các dự án thương mại hay các dự án nguồn mở, lãnh đạo kỹ thuật hay đóng góp cá nhân chất lượng cao.
 
-Các kỹ sư loại 1 tìm cách học chuyên sâu về KHMT, cho dù thông qua các kiểu học truyền thống hay bằng cách học hỏi không ngừng nghỉ trong suốt sự nghiệp của họ. Các kỹ sư loại 2 thường chỉ ở trên bề mặt, học các công cụ và công nghệ cụ thể hơn là nền tảng cơ bản tạo ra chúng, chỉ học các kỹ năng mới khi các công nghệ mới diễn ra và xuất hiện.
+Các kỹ sư loại 1 tìm cách học chuyên sâu về KHMT, cho dù thông qua các kiểu học truyền thống hay bằng cách học hỏi không ngừng nghỉ trong suốt sự nghiệp của họ. Các kỹ sư loại 2 thường chỉ hiểu những phần nổi, học các công cụ và công nghệ cụ thể hơn là nền tảng cơ bản tạo ra chúng, chỉ học các kỹ năng mới khi thị trường thay đổi.
 
-Hiện tại, số lượng người vào ngành IT đang tăng lên nhanh chóng, trong khi số lượng người tốt nghiệp KHMT thì  tương đối ổn định. Tình trạng dư cung của cá kỹ sư loại 2 này đang bắt đầu làm giảm cơ hội việc làm của chính họ, và đẩy họ ra khỏi ngành IT. Cho dù bạn đang phấn đấu để trở thành kỹ sư loại 1 hay chỉ đơn giản là tìm kiếm công việc an toàn hơn, học KHMT là con đường đúng đắn duy nhất.
+Hiện tại, số lượng người vào ngành IT đang tăng lên nhanh chóng, trong khi số lượng người tốt nghiệp KHMT thì tương đối ổn định. Tình trạng dư cung của cá kỹ sư loại 2 này đang bắt đầu làm giảm cơ hội việc làm của chính họ, và đẩy họ ra khỏi ngành IT. Cho dù bạn đang phấn đấu để trở thành kỹ sư loại 1 hay chỉ đơn giản là tìm kiếm công việc an toàn hơn, học KHMT là con đường đúng đắn duy nhất.
 
 [![](./images/bilotta-tweet.png)](https://twitter.com/jenna/status/838161631662092289)
 
-Hướng dẫn chi tiết cho các chủ đề
+Hướng dẫn chi tiết cho từng chủ đề
 --------------
 
 ### Lập trình
@@ -206,53 +206,53 @@ Bất kể bạn lựa chọn sách giáo trình hay các tài nguyên thứ c�
 Các câu hỏi thường gặp
 --------------------------
 
-#### Đối tượng mục tiêu của hướng dẫn này là ai?
+#### Ai nên tìm đọc hướng dẫn này?
 
-Trong suy nghĩ của chúng tôi, bạn là một kỹ sư phần mềm tự học, tốt nghiệp từ bootcamp hoặc học sinh phổ thông có khả năng, hoặc một sinh viên đại học đang tìm cách bổ sung cho chương trình giáo dục chính thức của mình bằng cách tự học. Câu hỏi về thời điểm bắt đầu cuộc hành trình này là một câu hỏi hoàn toàn cá nhân đối với mỗi người, nhưng hầu hết mọi người có xu hướng được hưởng lợi từ việc có một số kinh nghiệm chuyên môn trước khi đi quá sâu vào các lý thuyết KHMT. Ví dụ: chúng tôi nhận thấy rằng sinh viên *thích* học về hệ thống cơ sở dữ liệu nếu họ đã làm việc với cơ sở dữ liệu trong công việc, hoặc về mạng máy tính nếu họ đã làm việc trên một hoặc hai dự án web.
+Trong suy nghĩ của chúng tôi, bạn là một kỹ sư phần mềm tự học, tốt nghiệp từ bootcamp, hoặc học sinh phổ thông đam mê, hoặc một sinh viên đại học đang tìm cách bổ sung cho chương trình giáo dục chính thức của mình bằng cách tự học. Bao giờ bắt đầu hành trình học này là tùy mỗi người, nhưng hầu hết mọi người có xu hướng học tốt hơn khi đã có một số kinh nghiệm chuyên môn trước khi đi quá sâu vào các lý thuyết KHMT. Ví dụ: chúng tôi nhận thấy rằng sinh viên *thích* học về hệ thống cơ sở dữ liệu nếu họ đã làm việc với cơ sở dữ liệu trong công việc, hoặc về mạng máy tính nếu họ đã làm dự án web.
 
-#### AI/graphics/chủ-đề-X thì sao?
+#### Trí tuệ nhân tạo/đồ họa/chủ-đề-X thì sao?
 
-Chúng tôi đã cố gắng giới hạn danh sách của mình trong các chủ đề khoa học máy tính mà chúng tôi cảm thấy *mọi kỹ sư phần mềm làm việc thực tế* đều nên biết, bất kể chuyên môn hay ngành cụ thể nào. Theo kinh nghiệm của chúng tôi, đây sẽ là những chủ đề đêm lại hiệu quả cao nhất cho phần lớn các kỹ sư tự học và sinh viên tốt nghiệp bootcamp, đồng thời cung cấp một nền tảng vững chắc để nghiên cứu thêm. Sau đó, bạn sẽ ở một vị trí tốt hơn để chọn sách giáo trình hoặc các nghiên cứu, và học các khái niệm cốt lõi mà không cần hướng dẫn nhiều. Dưới đây là các điểm khởi đầu mà của chúng tôi đề xuất cho một số “môn tự chọn” phổ biến:
+Chúng tôi đã cố gắng giới hạn danh sách của mình trong các chủ đề khoa học máy tính mà chúng tôi cảm thấy *mọi kỹ sư phần mềm làm việc thực tế* đều nên biết, bất kể chuyên môn hay ngành cụ thể nào. Theo kinh nghiệm của chúng tôi, đây sẽ là những chủ đề đem lại hiệu quả cao nhất cho phần lớn các kỹ sư tự học và sinh viên tốt nghiệp bootcamp, đồng thời cung cấp một nền tảng vững chắc để nghiên cứu thêm. Sau đó, bạn sẽ ở một vị trí tốt hơn để chọn sách giáo trình hoặc các nghiên cứu, và học các khái niệm cốt lõi mà không cần hướng dẫn nhiều. Dưới đây là các gợi ý cho một số “môn tự chọn” phổ biến:
 
 - Đối với trí tuệ nhân tạo: học [Khóa học giới thiệu về AI của trường Berkeley](http://ai.berkeley.edu/) bằng cách xem video và hoàn thành các dự án Pacman. Dưới dạng sách giáo trình, hãy sử dụng sách của Russell và Norvig, mang tên *Trí tuệ nhân tạo: Phương pháp tiếp cận hiện đại*.
 - Đối với học máy: thực hiện khóa học của Andrew Ng trên Coursera. Hãy kiên nhẫn và đảm bảo rằng bạn hiểu các nguyên tắc cơ bản trước khi bắt đầu với các chủ đề mới hấp dẫn hơn như học sâu.
 - Đối với đồ họa máy tính: học [Berkeley's CS 184](http://inst.eecs.berkeley.edu/~cs184/fa12/onlinelectures.html), và sử dụng tài liệu [Đồ họa máy tính: Nguyên tắc và thực hành](https://www.amazon.com/Computer-Graphics-Principles-Practice-3rd/dp/0321399528) dưới dạng sách giáo trình.
 
-#### Thứ tự được đề xuất nghiêm ngặt đến mức nào?
+#### Có bắt buộc phải tuân theo trình tự này không?
 
-Trên thực tế, tất cả các chủ thể này có một số lượng trùng lặp đáng kể và liên quan đến nhau. Ví dụ: mối quan hệ giữa toán học rời rạc và thuật toán: học toán trước tiên sẽ giúp bạn phân tích và hiểu các thuật toán của mình sâu hơn, nhưng học thuật toán trước sẽ cung cấp động lực và bối cảnh lớn hơn cho toán học rời rạc. Tốt nhất, bạn nên xem lại cả hai chủ đề này nhiều lần trong suốt sự nghiệp của mình.
+Trên thực tế, tất cả các chủ đề này có nhiều phần kiến thức trùng lặp và liên quan đến nhau. Ví dụ: mối quan hệ giữa toán rời rạc và thuật toán: học toán trước sẽ giúp bạn phân tích và hiểu các thuật toán của mình sâu hơn, nhưng học thuật toán trước sẽ giúp bạn có động lực học toán rời rạc và biết ứng dụng cụ thể. Tốt nhất, bạn nên xem lại cả hai chủ đề này nhiều lần trong suốt sự nghiệp của mình.
 
-Do đó, thứ tự được đề xuất của chúng tôi chủ yếu ở đó để giúp bạn *chỉ việc bắt đầu*... nếu bạn có lý do thuyết phục để chọn một trình tự khác, thì hãy tiếp tục với nó. “Điều kiện tiên quyết” quan trọng nhất theo quan điểm của chúng tôi là: kiến ​​trúc máy tính trước hệ điều hành hoặc cơ sở dữ liệu, mạng và hệ điều hành trước hệ thống phân tán.
+Do đó, thứ tự được đề xuất của chúng tôi mang tính tham khảo cho người mới bắt đầu... nếu bạn có lý do thuyết phục để đi theo trình tự khác thì cứ làm. Những “học phần tiên quyết” quan trọng nhất theo quan điểm của chúng tôi là: kiến ​​trúc máy tính trước hệ điều hành hoặc cơ sở dữ liệu, mạng và hệ điều hành trước hệ thống phân tán.
 
 #### Hướng dẫn này so với các khoá học Open Source Society hoặc freeCodeCamp thì sao?
 
-Khi hướng dẫn này được viết lần đầu tiên vào năm 2016, [Hướng dẫn phần mềm nguồn mở OSS](https://github.com/open-source-society/computer-science) có quá nhiều chủ đề, đề xuất nhiều tài liệu không tốt cho nhiều chủ đề, và không cung cấp lý do cụ thể về việc tại sao hoặc khía cạnh nào của các khóa học có giá trị. Chúng tôi đã cố gắng giới hạn danh sách các khóa học của mình mà bạn *thực sự nên biết* với tư cách là một kỹ sư phần mềm bất kể chuyên môn của bạn, và giúp bạn hiểu lý do tại sao mỗi khóa học được bao gồm. Trong những năm tiếp theo, "Hướng dẫn phần mềm nguồn mở OSS" đã được cải thiện, nhưng chúng tôi vẫn nghĩ rằng hướng dẫn này của chúng tôi cung cấp một con đường rõ ràng và gắn kết hơn.
+Khi hướng dẫn này được viết lần đầu tiên vào năm 2016, [hướng dẫn OSS](https://github.com/open-source-society/computer-science) có quá nhiều chủ đề, đề xuất nhiều tài liệu chất lượng thấp, và chẳng giải thích tại sao cần học cái này cái kia. Chúng tôi đã cố gắng giới hạn danh sách các học phần mà bạn *thực sự nên biết* với tư cách là một kỹ sư phần mềm bất kể chuyên môn của bạn, và giúp bạn hiểu vai trò của mỗi học phần. Sau này, "hướng dẫn OSS" đã được cải thiện, nhưng chúng tôi vẫn cho rằng hướng dẫn này của chúng tôi cung cấp một con đường rõ ràng và gắn kết hơn.
 
-freeCodeCamp chủ yếu tập trung vào lập trình, không phải khoa học máy tính. Để biết lý do tại sao bạn có thể muốn học khoa học máy tính, hãy xem lại [ở trên](#tại-sao-phải-học-khoa-học-máy-tính). Nếu bạn chưa quen với lập trình, chúng tôi khuyên bạn nên ưu tiên làm điều đó và quay lại hướng dẫn này sau một hoặc hai năm.
+freeCodeCamp chủ yếu tập trung vào lập trình, không phải khoa học máy tính. Để biết lý do tại sao bạn có thể muốn học khoa học máy tính, hãy xem lại [ở trên](#tại-sao-phải-học-khoa-học-máy-tính). Nếu bạn chưa quen với lập trình, chúng tôi khuyên bạn ưu tiên học lập trình trước rồi quay lại hướng dẫn này sau khoảng một hai năm.
 
 #### Còn ngôn ngữ X thì sao?
 
-Học một ngôn ngữ lập trình cụ thể hoàn toàn khác với việc học về một lĩnh vực khoa học máy tính - học một ngôn ngữ sẽ *dễ dàng hơn* và *ít giá trị hơn nhiều*. Nếu bạn đã biết một vài ngôn ngữ, chúng tôi thực sự khuyên bạn chỉ cần làm theo hướng dẫn của chúng tôi và ghép nối giữa ngôn ngữ bạn biết và các khoảng trống kiến thức. Nếu bạn đã học lập trình tốt (chẳng hạn như thông qua *Cấu trúc và diễn giải các chương trình máy tính*), và đặc biệt là nếu bạn đã học trình biên dịch, bạn chỉ sẽ mất hơn một tuần để học những điều cần thiết của một ngôn ngữ mới, sau đó bạn có thể tìm hiểu về các thư viện/công cụ/hệ sinh thái trong công việc.
+Học một ngôn ngữ lập trình cụ thể hoàn toàn khác với việc học về một lĩnh vực khoa học máy tính - học một ngôn ngữ sẽ *dễ dàng hơn* và *ít giá trị hơn nhiều*. Nếu bạn đã biết một vài ngôn ngữ, chúng tôi thực sự khuyên bạn tập trung vào hướng dẫn của chúng tôi và không nóng vội với việc học ngôn ngữ mới. Nếu bạn đã học lập trình tốt (chẳng hạn như thông qua *Cấu trúc và diễn giải các chương trình máy tính*), và đặc biệt là nếu bạn đã học trình biên dịch, bạn chỉ sẽ mất hơn một tuần để học một ngôn ngữ mới, sau đó bạn có thể tìm hiểu về các thư viện/công cụ/hệ sinh thái trong công việc.
 
-#### Công nghệ thời thượng X thì sao?
+#### Công nghệ mới nổi X thì sao?
 
-Không có công nghệ đơn lẻ nào là đủ quan trọng để trở thành một phần cốt lõi trong quá trình học tập và tìm hiểu của bạn. Tuy nhiên, thật tuyệt khi bạn rất hào hứng khi tìm hiểu về công nghệ đó. Bí quyết là làm việc từ công nghệ cụ thể, học sang lĩnh vực hoặc khái niệm cơ bản, và tìm hiểu sâu về điều đó trước khi xem công nghệ thời thượng của bạn phù hợp như thế nào với bức tranh lớn hơn.
+Không có công nghệ đơn lẻ nào là đủ quan trọng để trở thành một phần cốt lõi trong quá trình học tập và tìm hiểu của bạn. Tuy nhiên, thật tuyệt khi bạn rất hào hứng khi tìm hiểu về công nghệ đó. Bí quyết là làm việc với công nghệ cụ thể, rồi học sâu sang lĩnh vực hoặc khái niệm cơ bản và kiểm tra xem công nghệ mới nổi của bạn phù hợp như thế nào với bức tranh lớn hơn.
 
 #### Tại sao bạn vẫn đề xuất SICP?
 
-Bạn hãy nhìn xem. Một số người thấy "Cấu trúc và diễn giải các chương trình máy tính" (SICP) thật sự khó hiểu và đau đầu, đây là một đặc điểm mà rất ít cuốn sách khác có đặc điểm chung. Nếu bạn không thấy thích cuốn sách này, bạn luôn có thể thử một cái gì đó khác và quay lại với SICP sau.
+Học đi thì biết. Một số người thấy "Cấu trúc và diễn giải các chương trình máy tính" (SICP) mở mang đầu óc, đây là một đặc điểm mà rất ít cuốn sách khác có được. Nếu bạn không thấy thích cuốn sách này, bạn luôn có thể thử cuốn khác và quay lại với SICP sau.
 
 #### Tại sao bạn vẫn giới thiệu cuốn "Sách Rồng"?
 
-"Sách Rồng" vẫn là tài liệu đơn lẻ đầy đủ nhất cho các trình biên dịch. Nó có một đoạn tệ, thường là do nhấn mạnh quá mức vào một số chủ đề không còn phù hợp để đề cập chi tiết ngày nay, chẳng hạn như parsing (phân tích). Vấn đề là, cuốn sách không bao giờ có ý định nghiên cứu từ trang đầu đến trang cuối, mà nó chỉ nhằm cung cấp nguồn tài liệu đầy đủ cho một giảng viên tổng hợp chúng thành một khóa học. Tương tự, một người tự học có thể chọn cuộc lối đi của riêng họ thông qua cuốn sách, hoặc tốt hơn là làm theo những gợi ý mà các giảng viên đã đưa ra trong các tóm tắt khóa học của họ.
+"Sách Rồng" vẫn là tài liệu đơn lẻ đầy đủ nhất cho các trình biên dịch. Nó mang tiếng xấu thường là do nhấn mạnh quá mức vào một số chủ đề không còn phù hợp để đề cập chi tiết ngày nay, chẳng hạn như phân tích (parsing). Vấn đề là, cuốn sách không phải để đọc một mạch từ đầu đến cuối, mà nó chỉ nhằm cung cấp nguồn tài liệu đầy đủ cho một giảng viên tổng hợp chúng thành một khóa học. Tương tự, một người tự học có thể chọn cuộc lối đi của riêng họ thông qua cuốn sách, hoặc tốt hơn là làm theo những gợi ý mà các giảng viên đã đưa ra trong phần tóm tắt của một khóa học.
 
 #### Làm cách nào để mua sách giáo trình với giá rẻ?
 
-Nhiều sách giáo trình mà chúng tôi đề xuất được cung cấp miễn phí trên mạng, nhờ sự hào phóng của tác giả. Đối với những sách không có, chúng tôi khuyên bạn nên mua các cuốn sách đã qua sử dụng của các phiên bản cũ hơn. Theo nguyên tắc chung, nếu đã có nhiều hơn một vài ấn bản sách giáo trình, thì rất có thể một phiên bản cũ hơn là hoàn toàn phù hợp. Chắc chắn một điều là phiên bản mới nhất tốt không thể tốt hơn 10 lần so với phiên bản cũ hơn, ngay cả khi đó là sự khác biệt về giá giữa hai phiên bản!
+Nhiều tác giả đã hào phóng đăng tải miễn phí những cuốn sách chúng tôi đề xuất. Nếu như không có bản miễn phí, bạn có thể mua các phiên bản cũ đã qua sử dụng của cùng cuốn sách. Thường thì nếu sách đã được tái bản nhiều lần thì những bản cũ vẫn rất tốt. Phiên bản mới nhất không thể tốt gấp mười phiên bản cũ của cùng một cuốn sách, dù có thể giá nó gấp mười lần!
 
-#### Ai tạo ra hướng dẫn này?
+#### Ai là tác giả của hướng dẫn này?
 
-Hướng dẫn này ban đầu được viết bởi [Oz Nova](https://twitter.com/oznova_) và [Myles Byrne](https://twitter.com/quackingduck), với các cập nhật vào 2020 của Oz. Nó dựa trên kinh nghiệm của chúng tôi giảng dạy kiến thức khoa học máy tính nền tảng cho hơn 1000 kỹ sư chủ yếu là tự học và sinh viên tốt nghiệp bootcamp mà học trong các nhóm nhỏ ở San Francisco hay trực tuyến. Cảm ơn tất cả các sinh viên của chúng tôi vì đã tiếp tục phản hồi về các nguồn tài liệu tự học.
+Hướng dẫn này ban đầu được viết bởi [Oz Nova](https://twitter.com/oznova_) và [Myles Byrne](https://twitter.com/quackingduck), với và được Oz cập nhật năm 2020, từ kinh nghiệm giảng dạy kiến thức khoa học máy tính nền tảng cho hơn 1000 kỹ sư chủ yếu là tự học và sinh viên tốt nghiệp bootcamp mà học trong các nhóm nhỏ ở San Francisco hay học trực tuyến. Cảm ơn tất cả các sinh viên của chúng tôi vì đã tiếp tục phản hồi về các nguồn tài liệu tự học.
 
 Chúng tôi rất tự tin rằng bạn có thể tự học mọi thứ ở trên, nếu có đủ thời gian và động lực. Nhưng nếu bạn thích một chương trình chuyên sâu, có cấu trúc, có người hướng dẫn, bạn có thể quan tâm đến khoá học về máy tính trên https://bradfieldcs.com/csi/ của chúng tôi. Chúng tôi [KHÔNG](https://ozwrites.com/masters/) khuyên bạn theo đuổi bằng thạc sĩ.
 
